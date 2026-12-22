@@ -1,8 +1,8 @@
 # P3 repro-harness — MANIFEST
 
 Standalone, deanonymized reproduction package for the P3 (`benchmark
-forensics`) quantitative pipeline. This is a normal, public code release —
-DMLR review for this venue is single-blind, and this repo carries full
+forensics`) quantitative pipeline. This is a normal, public code release,
+and this repo carries full
 author attribution by design (Jiaxuan Chen / github.com/Adonyth), consistent
 with the public GitHub issue/PR trail this paper documents
 (PolymathicAI/the_well #75, #78, #92, #93).
